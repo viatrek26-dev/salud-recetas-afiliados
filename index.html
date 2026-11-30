@@ -97,6 +97,12 @@
       margin-top: auto; display: block; padding: 12px 16px; border-radius: 12px; text-align: center;
       background: var(--accent); color: #1f1a10; font-weight: 700; text-decoration: none;
     }
+    .btn-hotmart {
+      margin-top: auto; display: block; padding: 12px 16px; border-radius: 12px; text-align: center;
+      background: var(--brand); color: #fff; font-weight: 700; text-decoration: none;
+    }
+    .subhead { font-size: 1.15rem; margin: 28px 0 14px; }
+    .subhead:first-of-type { margin-top: 0; }
     .notice {
       margin: 0 0 24px; padding: 12px 16px; border-radius: 12px;
       background: var(--notice-bg); border: 1px solid var(--notice-border); font-size: .92rem;
@@ -125,8 +131,11 @@
     - Nada de promesas médicas ni de experiencias inventadas con productos.
     - Enlaces de Amazon: https://www.amazon.com/dp/ASIN?tag=... (nunca acortadores externos)
       y siempre con target="_blank" rel="nofollow sponsored".
+    - Enlaces de Hotmart: solo tu HotLink de afiliado (go.hotmart.com/...), con su aviso propio.
     - Sin precios fijos: "Consulta el precio actual en Amazon".
-    - Los productos y enlaces salen de catalogo/amazon.md (solo filas con estado "aprobado").
+    - Sin resultados garantizados en cursos ni productos.
+    - Los productos y cursos salen de catalogo/amazon.md (solo filas con estado "aprobado").
+    - Antes de publicar, busca "TODO_": no debe quedar ninguno fuera de comentarios.
     ================================================================
   -->
 
@@ -246,11 +255,14 @@
     <section id="recursos" aria-labelledby="titulo-recursos">
       <div class="wrap">
         <h2 id="titulo-recursos">Recursos recomendados</h2>
-        <p class="section-intro">Utensilios que facilitan las recetas y el meal prep. Mostramos las características que indica cada fabricante; no son reseñas de uso personal.</p>
+        <p class="section-intro">Utensilios y guías que facilitan las recetas y el meal prep. Mostramos lo que indica cada fabricante o autor; no son reseñas de uso personal.</p>
+
+        <!-- ===================== A) UTENSILIOS — AMAZON ===================== -->
+        <h3 class="subhead" id="recursos-amazon">🛒 Utensilios de cocina</h3>
 
         <!--
           ===== AVISO DE AFILIADO DE AMAZON (CLAUDE.md 2.1) =====
-          ACTÍVALO (quita este comentario) en cuanto haya al menos UN enlace real de Amazon en esta sección.
+          ACTÍVALO (quita este comentario) en cuanto haya al menos UN enlace real de Amazon en este bloque.
           Debe quedar visible y junto a los enlaces, no solo en el pie de página.
 
         <p class="notice"><strong>#afiliado</strong> · Como Asociado de Amazon, gano dinero con las compras que cumplan los requisitos.</p>
@@ -258,38 +270,80 @@
 
         <div class="grid">
 
-          <!-- RECURSO 1 — Sustituye el nombre, los beneficios y el botón con los datos aprobados en catalogo/amazon.md -->
+          <!--
+            RECURSO AMAZON 1 — Datos de la fila "aprobado" de catalogo/amazon.md (origen: amazon).
+            Cuando tengas el producto, sustituye el <span class="btn-pending"> por este enlace:
+            <a class="btn-amazon" href="TODO_AMAZON_URL" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+            Formato de TODO_AMAZON_URL:  https://www.amazon.com/dp/TODO_ASIN?tag=TODO_AMAZON_TAG
+          -->
           <article class="card resource">
             <span class="tag">Meal prep</span>
             <h3>Recipientes herméticos para meal prep</h3>
             <p>Para repartir las raciones de la semana y llevar la comida al trabajo.</p>
-            <!--
-              Cuando tengas el producto aprobado, sustituye el <span> de abajo por este enlace:
-              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
-              (TODO_AMAZON_URL = https://www.amazon.com/dp/ASIN)
-            -->
             <span class="btn-pending">Enlace próximamente</span>
           </article>
 
-          <!-- RECURSO 2 -->
+          <!--
+            RECURSO AMAZON 2
+            <a class="btn-amazon" href="TODO_AMAZON_URL" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+            TODO_AMAZON_URL = https://www.amazon.com/dp/TODO_ASIN?tag=TODO_AMAZON_TAG
+          -->
           <article class="card resource">
             <span class="tag">Utensilios</span>
             <h3>Báscula de cocina digital</h3>
             <p>Útil para seguir las cantidades de las recetas y preparar raciones similares.</p>
-            <!--
-              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
-            -->
             <span class="btn-pending">Enlace próximamente</span>
           </article>
 
-          <!-- RECURSO 3 -->
+          <!--
+            RECURSO AMAZON 3
+            <a class="btn-amazon" href="TODO_AMAZON_URL" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+            TODO_AMAZON_URL = https://www.amazon.com/dp/TODO_ASIN?tag=TODO_AMAZON_TAG
+          -->
           <article class="card resource">
             <span class="tag">Utensilios</span>
             <h3>Centrifugadora de ensalada</h3>
             <p>Lava y escurre hojas verdes y hierbas para que la ensalada dure más fresca.</p>
-            <!--
-              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
-            -->
+            <span class="btn-pending">Enlace próximamente</span>
+          </article>
+
+        </div>
+
+        <!-- ===================== B) GUÍAS Y CURSOS — HOTMART ===================== -->
+        <h3 class="subhead" id="recursos-hotmart">📘 Guías y cursos digitales</h3>
+
+        <!--
+          ===== AVISO DE AFILIADO DE HOTMART (CLAUDE.md 3) =====
+          ACTÍVALO (quita este comentario) en cuanto haya al menos UN enlace real de Hotmart en este bloque.
+
+        <p class="notice"><strong>#afiliado</strong> · Este enlace es de afiliado: si compras, recibo una comisión sin coste extra para ti.</p>
+        -->
+
+        <div class="grid">
+
+          <!--
+            RECURSO HOTMART 1 — Datos de la fila "aprobado" de catalogo/amazon.md (origen: hotmart).
+            Cuando tengas el curso, sustituye el <span class="btn-pending"> por este enlace:
+            <a class="btn-hotmart" href="TODO_HOTMART_URL" target="_blank" rel="nofollow sponsored">Ver el curso →</a>
+            TODO_HOTMART_URL = tu HotLink de afiliado (https://go.hotmart.com/TODO_HOTMART_ID)
+            Escribe el título y la descripción con lo que indica el productor; sin prometer resultados.
+          -->
+          <article class="card resource">
+            <span class="tag">Guía digital</span>
+            <h3>Guía de planificación de comidas semanales</h3>
+            <p>Un recurso para organizar menús y listas de la compra de forma sencilla.</p>
+            <span class="btn-pending">Enlace próximamente</span>
+          </article>
+
+          <!--
+            RECURSO HOTMART 2
+            <a class="btn-hotmart" href="TODO_HOTMART_URL" target="_blank" rel="nofollow sponsored">Ver el curso →</a>
+            TODO_HOTMART_URL = https://go.hotmart.com/TODO_HOTMART_ID
+          -->
+          <article class="card resource">
+            <span class="tag">Curso online</span>
+            <h3>Curso de cocina saludable para el día a día</h3>
+            <p>Para aprender técnicas básicas y recetas equilibradas a tu ritmo.</p>
             <span class="btn-pending">Enlace próximamente</span>
           </article>
 
