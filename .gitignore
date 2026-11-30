@@ -1,0 +1,23 @@
+# Registros y capturas del navegador (pueden incluir ubicación o datos de sesión)
+.playwright-mcp/
+
+# Secretos y configuración local
+.env
+.env.*
+.claude/settings.local.json
+*.pem
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias de versiones anteriores (incluyen contenido de Tecnología)
+_archivo/
+
+# Solo se publican la web y el catálogo; el resto se queda en local
+CLAUDE.md
+.claude/
+videos/
+borrador-candidatos.md

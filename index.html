@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas saludables · Cocina fácil y hábitos sencillos</title>
+  <meta name="description" content="Recetas saludables y fáciles, ideas de meal prep y hábitos cotidianos para comer mejor sin complicarte.">
+  <style>
+    :root {
+      --bg: #f7faf8;
+      --surface: #ffffff;
+      --text: #1f2d27;
+      --muted: #5b6b64;
+      --brand: #0f7a55;
+      --brand-soft: #e3f3ec;
+      --accent: #f2a541;
+      --border: #dfe8e3;
+      --notice-bg: #fff7e8;
+      --notice-border: #f3d9a4;
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111815;
+        --surface: #18221e;
+        --text: #e7efeb;
+        --muted: #a3b3ab;
+        --brand: #4cc79a;
+        --brand-soft: #1d3a2f;
+        --accent: #f2b35c;
+        --border: #2a3832;
+        --notice-bg: #2b2416;
+        --notice-border: #5a4824;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    a { color: var(--brand); }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+    /* Encabezado y navegación */
+    header.site { background: var(--surface); border-bottom: 1px solid var(--border); }
+    .site-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+    .logo { font-weight: 800; font-size: 1.15rem; text-decoration: none; color: var(--text); }
+    .logo span { color: var(--brand); }
+    nav ul { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+    nav a {
+      display: inline-block; padding: 6px 12px; border-radius: 999px;
+      text-decoration: none; font-size: .92rem; font-weight: 600; color: var(--muted);
+    }
+    nav a:hover, nav a:focus-visible { background: var(--brand-soft); color: var(--brand); outline: none; }
+
+    .hero { padding: 48px 0 32px; text-align: center; }
+    .hero h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height: 1.2; margin: 0 0 12px; }
+    .hero p { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: 1.05rem; }
+
+    section { padding: 32px 0; }
+    section > .wrap > h2 { font-size: 1.6rem; margin: 0 0 6px; }
+    .section-intro { color: var(--muted); margin: 0 0 24px; }
+
+    /* Tarjetas */
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; display: flex; flex-direction: column;
+    }
+    .card h3 { margin: 0 0 4px; font-size: 1.2rem; }
+    .tag {
+      display: inline-block; width: fit-content; margin-bottom: 10px; padding: 3px 10px;
+      border-radius: 999px; background: var(--brand-soft); color: var(--brand);
+      font-size: .78rem; font-weight: 700; letter-spacing: .02em;
+    }
+    .meta { color: var(--muted); font-size: .88rem; margin: 0 0 12px; }
+    .card h4 { margin: 14px 0 6px; font-size: .95rem; }
+    .card ul, .card ol { margin: 0; padding-left: 20px; }
+    .card li { margin-bottom: 4px; }
+    .context {
+      margin-top: 16px; padding: 12px 14px; border-radius: 12px;
+      background: var(--brand-soft); font-size: .9rem;
+    }
+    .context strong { color: var(--brand); }
+
+    /* Recursos recomendados */
+    .resource p { color: var(--muted); margin: 0 0 12px; }
+    .btn-pending {
+      margin-top: auto; display: block; padding: 12px 16px; border-radius: 12px; text-align: center;
+      border: 2px dashed var(--border); color: var(--muted); font-weight: 600; font-size: .92rem;
+    }
+    .btn-amazon {
+      margin-top: auto; display: block; padding: 12px 16px; border-radius: 12px; text-align: center;
+      background: var(--accent); color: #1f1a10; font-weight: 700; text-decoration: none;
+    }
+    .notice {
+      margin: 0 0 24px; padding: 12px 16px; border-radius: 12px;
+      background: var(--notice-bg); border: 1px solid var(--notice-border); font-size: .92rem;
+    }
+
+    .habits { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); list-style: none; padding: 0; margin: 0; }
+    .habits li { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+
+    /* Pie de página */
+    footer.site {
+      margin-top: 32px; padding: 28px 0; background: var(--surface);
+      border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem;
+    }
+    footer.site p { margin: 0 0 10px; }
+    .health-disclaimer {
+      padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border); color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+  <!--
+    ================================================================
+    REGLAS DEL PROYECTO (ver CLAUDE.md)
+    - Enfoque: solo salud general, hábitos y recetas saludables.
+    - Nada de promesas médicas ni de experiencias inventadas con productos.
+    - Enlaces de Amazon: https://www.amazon.com/dp/ASIN?tag=... (nunca acortadores externos)
+      y siempre con target="_blank" rel="nofollow sponsored".
+    - Sin precios fijos: "Consulta el precio actual en Amazon".
+    - Los productos y enlaces salen de catalogo/amazon.md (solo filas con estado "aprobado").
+    ================================================================
+  -->
+
+  <header class="site">
+    <div class="wrap site-top">
+      <a class="logo" href="#inicio">🥗 Cocina <span>Saludable</span></a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#recetas">Recetas</a></li>
+          <li><a href="#habitos">Hábitos</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <div class="wrap hero">
+      <h1>Comer mejor, sin complicarte</h1>
+      <p>Recetas sencillas, ideas para organizar tus comidas y pequeños hábitos del día a día. Información práctica y transparente, sin dietas milagro.</p>
+    </div>
+
+    <!-- ===================== RECETAS SALUDABLES ===================== -->
+    <section id="recetas" aria-labelledby="titulo-recetas">
+      <div class="wrap">
+        <h2 id="titulo-recetas">Recetas saludables</h2>
+        <p class="section-intro">Tres ideas fáciles para el desayuno, la comida y la cena. Las cantidades son orientativas: ajústalas a tu apetito y a tus necesidades.</p>
+
+        <div class="grid">
+
+          <article class="card">
+            <span class="tag">Desayuno</span>
+            <h3>Avena nocturna con frutos rojos</h3>
+            <p class="meta">1 ración · 5 min de preparación + reposo en la nevera</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>40 g de copos de avena</li>
+              <li>150 ml de leche o bebida vegetal sin azúcar</li>
+              <li>2 cucharadas de yogur natural</li>
+              <li>1 cucharadita de semillas de chía</li>
+              <li>Un puñado de frutos rojos</li>
+              <li>Canela al gusto</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>Mezcla la avena, la leche, el yogur, la chía y la canela en un tarro.</li>
+              <li>Tápalo y déjalo en la nevera toda la noche (mínimo 4 h).</li>
+              <li>Por la mañana, añade los frutos rojos por encima.</li>
+            </ol>
+            <p class="context"><strong>¿Por qué es una buena opción?</strong> La avena es un cereal integral que aporta fibra, y la fruta suma vitaminas y más fibra. Si la preparas la noche anterior, tienes un desayuno equilibrado listo aunque vayas con prisa.</p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Comida · Meal prep</span>
+            <h3>Ensalada de garbanzos y verduras</h3>
+            <p class="meta">2 raciones · 15 min · aguanta 2–3 días en la nevera</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>400 g de garbanzos cocidos (escurridos y enjuagados)</li>
+              <li>1 pepino y 1 pimiento rojo en dados</li>
+              <li>10 tomates cherry partidos por la mitad</li>
+              <li>¼ de cebolla morada picada</li>
+              <li>Perejil fresco</li>
+              <li>Aceite de oliva virgen extra, zumo de limón, sal y pimienta</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>Mezcla los garbanzos con todas las verduras en un bol grande.</li>
+              <li>Aliña con aceite, limón, sal y pimienta y añade el perejil.</li>
+              <li>Repártela en recipientes herméticos para los próximos días.</li>
+            </ol>
+            <p class="context"><strong>¿Por qué es una buena opción?</strong> Las legumbres aportan proteína vegetal y fibra, y las verduras, color y volumen. Es una comida completa que se lleva fácilmente al trabajo y no necesita calentarse.</p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Cena</span>
+            <h3>Salmón al horno con verduras en bandeja</h3>
+            <p class="meta">2 raciones · 10 min de preparación + 20 min de horno</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>2 lomos de salmón</li>
+              <li>1 calabacín y 1 pimiento en trozos</li>
+              <li>1 cebolla en gajos</li>
+              <li>Un chorrito de aceite de oliva virgen extra</li>
+              <li>Ajo en polvo, pimentón, sal y limón</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>Precalienta el horno a 200 °C.</li>
+              <li>Coloca las verduras en una bandeja con aceite y especias y hornéalas 10 min.</li>
+              <li>Añade el salmón, sazona y hornea 10–12 min más, hasta que esté hecho por dentro.</li>
+              <li>Sirve con un chorrito de limón.</li>
+            </ol>
+            <p class="context"><strong>¿Por qué es una buena opción?</strong> El pescado azul es fuente de proteína y de grasas omega-3, y se cocina todo en una sola bandeja con poco aceite, así que también hay menos que fregar.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HÁBITOS ===================== -->
+    <section id="habitos" aria-labelledby="titulo-habitos">
+      <div class="wrap">
+        <h2 id="titulo-habitos">Hábitos sencillos</h2>
+        <p class="section-intro">Pequeños gestos cotidianos que ayudan a organizarte y a comer de forma más variada.</p>
+        <ul class="habits">
+          <li><strong>🗓️ Planifica la semana.</strong> Dedica un rato del domingo a decidir 3–4 comidas y haz la lista de la compra.</li>
+          <li><strong>🥦 Medio plato de verdura.</strong> Una forma visual y sencilla de equilibrar comidas y cenas.</li>
+          <li><strong>💧 Agua a mano.</strong> Tener una botella a la vista ayuda a acordarte de beber a lo largo del día.</li>
+          <li><strong>🍱 Cocina doble.</strong> Si preparas legumbres o cereales, haz cantidad extra para otro día.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== RECURSOS RECOMENDADOS ===================== -->
+    <section id="recursos" aria-labelledby="titulo-recursos">
+      <div class="wrap">
+        <h2 id="titulo-recursos">Recursos recomendados</h2>
+        <p class="section-intro">Utensilios que facilitan las recetas y el meal prep. Mostramos las características que indica cada fabricante; no son reseñas de uso personal.</p>
+
+        <!--
+          ===== AVISO DE AFILIADO DE AMAZON (CLAUDE.md 2.1) =====
+          ACTÍVALO (quita este comentario) en cuanto haya al menos UN enlace real de Amazon en esta sección.
+          Debe quedar visible y junto a los enlaces, no solo en el pie de página.
+
+        <p class="notice"><strong>#afiliado</strong> · Como Asociado de Amazon, gano dinero con las compras que cumplan los requisitos.</p>
+        -->
+
+        <div class="grid">
+
+          <!-- RECURSO 1 — Sustituye el nombre, los beneficios y el botón con los datos aprobados en catalogo/amazon.md -->
+          <article class="card resource">
+            <span class="tag">Meal prep</span>
+            <h3>Recipientes herméticos para meal prep</h3>
+            <p>Para repartir las raciones de la semana y llevar la comida al trabajo.</p>
+            <!--
+              Cuando tengas el producto aprobado, sustituye el <span> de abajo por este enlace:
+              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+              (TODO_AMAZON_URL = https://www.amazon.com/dp/ASIN)
+            -->
+            <span class="btn-pending">Enlace próximamente</span>
+          </article>
+
+          <!-- RECURSO 2 -->
+          <article class="card resource">
+            <span class="tag">Utensilios</span>
+            <h3>Báscula de cocina digital</h3>
+            <p>Útil para seguir las cantidades de las recetas y preparar raciones similares.</p>
+            <!--
+              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+            -->
+            <span class="btn-pending">Enlace próximamente</span>
+          </article>
+
+          <!-- RECURSO 3 -->
+          <article class="card resource">
+            <span class="tag">Utensilios</span>
+            <h3>Centrifugadora de ensalada</h3>
+            <p>Lava y escurre hojas verdes y hierbas para que la ensalada dure más fresca.</p>
+            <!--
+              <a class="btn-amazon" href="TODO_AMAZON_URL?tag=TODO_AMAZON_TAG" target="_blank" rel="nofollow sponsored">Ver en Amazon →</a>
+            -->
+            <span class="btn-pending">Enlace próximamente</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p class="health-disclaimer"><strong>Aviso informativo:</strong> el contenido de esta página sobre salud, bienestar y recetas saludables es únicamente informativo y educativo, y no sustituye el consejo, el diagnóstico ni el tratamiento de un profesional de la salud. Si tienes una condición médica, alergias o necesidades nutricionales específicas, o antes de tomar suplementos, consulta a tu médico o a un dietista-nutricionista.</p>
+      <!-- Aviso de Amazon en el pie de página: obligatorio en todas las páginas (CLAUDE.md 2.4). -->
+      <p>En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+      <p>© <span id="year">2026</span> · Cocina Saludable. Los precios y la disponibilidad de los productos pueden cambiar; consulta siempre la información actual en la tienda.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
