@@ -18,6 +18,10 @@ _archivo/
 
 # Solo se publican la web y el catálogo; el resto se queda en local
 CLAUDE.md
-.claude/
+.claude/*
+!.claude/skills/
+!.claude/agents/
+.claude/agents/*
+!.claude/agents/revisor-final.md
 videos/
 borrador-candidatos.md
